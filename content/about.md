@@ -1,5 +1,6 @@
 +++
 title = 'About'
+showdate = false
 date = 2024-09-11T17:06:26+01:00
 draft = false
 +++
